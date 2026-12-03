@@ -212,6 +212,14 @@ span {
 
 /* -------------------------- SECTIONS -------------------------- */
 
+/* ------- HEADER ------- */
+
+.header {
+  background-color: lightcoral;
+  height: 100vh;
+  min-height: 800px;
+}
+
 /* ------- NAVBAR ------- */
 
 .navbar {
