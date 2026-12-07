@@ -98,7 +98,7 @@ Black: #000000 (Black)
   --black: #000000;
 
   /* MISCELLANEOUS */
-  --nav-height: 300px; /* Update the value in the flexbox topic */
+  --nav-height: 100px; /* Update the value in the flexbox topic */
 }
 
 * {
@@ -266,6 +266,11 @@ span {
   background-color: lightcoral;
 }
 
+.nav-btn-container {
+  display: flex;
+  gap: 2rem;
+}
+
 /* ------- HERO SECTION ------- */
 
 .hero-section {
@@ -334,6 +339,17 @@ span {
   display: flex;
   flex-direction: column;
   align-items: center;
+  gap: 1rem;
+}
+
+.social-icons-container {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-links-container {
+  display: flex;
+  gap: 1rem;
 }
 
 .social-icons {
